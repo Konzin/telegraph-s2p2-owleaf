@@ -32,3 +32,11 @@ completed in this window. Evaluation material above is the evaluator-track entry
 Eval-pool upload: no fee, no bond. Miner bond is test USDC (mintable/faucet) but
 registration needs Sepolia ETH gas. Telegraph MCP asks are paid from an Anjoman
 balance, so MCP evidence requires account sign-in and balance.
+
+## Volume update 27 Dec 2026 (19:48 WITA)
+Added 140 preference-pair rows (20 each: translation, sentiment, URL-safe,
+keyword, fraud, code generation, code review) in `eval2/`, all accepted by
+devnode with 0 duplicates. URL-safe/fraud first versions were rejected
+`too_short`; lengthened versions in `eval3/` were re-uploaded and accepted.
+Node total for contributor now exceeds 500 rows (API response capped at 500),
+with admitted rows growing as material check proceeds.
