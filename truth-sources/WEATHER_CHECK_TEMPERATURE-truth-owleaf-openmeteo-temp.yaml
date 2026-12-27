@@ -1,0 +1,29 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-openmeteo-temp
+protocol: generic
+name: Open-Meteo
+description: Free weather API, current temperature by coordinates, no key.
+base_url: https://api.open-meteo.com
+auth:
+  type: none
+endpoints:
+  - path: /forecast
+    external_path: /v1/forecast?current=temperature_2m
+    method: GET
+    description: Free weather API, current temperature by coordinates, no key.
+    intents: [WEATHER_CHECK_TEMPERATURE]
+    params:
+      query:
+        required:
+          - name: latitude
+            type: number
+            intents: ['*']
+            description: Latitude decimal degrees.
+          - name: longitude
+            type: number
+            intents: ['*']
+            description: Longitude decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

@@ -1,0 +1,18 @@
+version: "1"
+kind: miner
+slug: owleaf-crypto-coinbase
+protocol: generic
+name: Owleaf Crypto Price (Coinbase spot)
+description: Spot price in USD for a crypto asset from the free public Coinbase API. No API key.
+base_url: https://api.coinbase.com
+auth:
+  type: none
+endpoints:
+  - path: /spot
+    external_path: /v2/prices/BTC-USD/spot
+    method: GET
+    description: Current spot price of BTC in USD. For other assets replace BTC in the pair, for example ETH-USD, SOL-USD, BNB-USD, XRP-USD.
+    intents: [CRYPTO_PRICE_USD]
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

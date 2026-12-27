@@ -1,0 +1,34 @@
+version: "1"
+kind: miner
+slug: owleaf-weather-openmeteo
+protocol: generic
+name: Owleaf Weather (Open-Meteo)
+description: Current temperature and forecast from the free Open-Meteo API by latitude and longitude. No API key. Temperatures in degrees Celsius.
+base_url: https://api.open-meteo.com
+auth:
+  type: none
+endpoints:
+  - path: /temperature
+    external_path: /v1/forecast
+    method: GET
+    description: Current 2m air temperature and hourly forecast for a latitude/longitude point. Use for WEATHER_CHECK_TEMPERATURE and WEATHER_FORECAST_GENERAL.
+    intents: [WEATHER_CHECK_TEMPERATURE, WEATHER_FORECAST_GENERAL]
+    params:
+      query:
+        required:
+          - name: latitude
+            type: number
+            intents: ["*"]
+            description: Latitude in decimal degrees, -90 to 90.
+          - name: longitude
+            type: number
+            intents: ["*"]
+            description: Longitude in decimal degrees, -180 to 180.
+          - name: current
+            type: string
+            intents: ["*"]
+            description: Current variables to return, use temperature_2m.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE
+    - WEATHER_FORECAST_GENERAL

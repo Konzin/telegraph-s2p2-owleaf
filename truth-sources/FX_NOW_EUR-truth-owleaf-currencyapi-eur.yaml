@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-currencyapi-eur
+protocol: generic
+name: currency-api (jsDelivr)
+description: Free daily currency rates via CDN, no key.
+base_url: https://cdn.jsdelivr.net
+auth:
+  type: none
+endpoints:
+  - path: /usd
+    external_path: /npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json
+    method: GET
+    description: Free daily currency rates via CDN, no key.
+    intents: [FX_NOW_EUR]
+semantics:
+  supported_intents:
+    - FX_NOW_EUR

@@ -1,0 +1,25 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-coingecko-price
+protocol: generic
+name: CoinGecko
+description: Free crypto prices in USD, no key.
+base_url: https://api.coingecko.com
+auth:
+  type: none
+endpoints:
+  - path: /price
+    external_path: /api/v3/simple/price?vs_currencies=usd
+    method: GET
+    description: Free crypto prices in USD, no key.
+    intents: [CRYPTO_PRICE_USD]
+    params:
+      query:
+        required:
+          - name: ids
+            type: string
+            intents: ['*']
+            description: Coin id, for example bitcoin, ethereum, solana.
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

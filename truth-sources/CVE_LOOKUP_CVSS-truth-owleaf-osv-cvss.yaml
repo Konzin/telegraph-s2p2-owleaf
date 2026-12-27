@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-osv-cvss
+protocol: generic
+name: OSV.dev
+description: Free OSV vulnerability database with CVSS severity, no key.
+base_url: https://api.osv.dev
+auth:
+  type: none
+endpoints:
+  - path: /vulns
+    external_path: /v1/vulns/CVE-2021-44228
+    method: GET
+    description: Free OSV vulnerability database with CVSS severity, no key.
+    intents: [CVE_LOOKUP_CVSS]
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

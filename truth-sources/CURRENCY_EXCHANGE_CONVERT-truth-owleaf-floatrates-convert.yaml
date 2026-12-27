@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-floatrates-convert
+protocol: generic
+name: FloatRates daily
+description: Free daily exchange rates feed, no key.
+base_url: https://www.floatrates.com
+auth:
+  type: none
+endpoints:
+  - path: /daily
+    external_path: /daily/usd.json
+    method: GET
+    description: Free daily exchange rates feed, no key.
+    intents: [CURRENCY_EXCHANGE_CONVERT]
+semantics:
+  supported_intents:
+    - CURRENCY_EXCHANGE_CONVERT

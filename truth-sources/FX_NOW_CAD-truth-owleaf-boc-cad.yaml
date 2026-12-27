@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-boc-cad
+protocol: generic
+name: Bank of Canada Valet
+description: Official Bank of Canada daily USD/CAD rate, no key.
+base_url: https://www.bankofcanada.ca
+auth:
+  type: none
+endpoints:
+  - path: /valet
+    external_path: /valet/observations/FXUSDCAD/json?recent=1
+    method: GET
+    description: Official Bank of Canada daily USD/CAD rate, no key.
+    intents: [FX_NOW_CAD]
+semantics:
+  supported_intents:
+    - FX_NOW_CAD

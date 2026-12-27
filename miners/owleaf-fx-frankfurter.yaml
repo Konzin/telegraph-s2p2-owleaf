@@ -1,0 +1,37 @@
+version: "1"
+kind: miner
+slug: owleaf-fx-frankfurter
+protocol: generic
+name: Owleaf FX (Frankfurter / ECB reference rates)
+description: USD exchange rates and conversions from the free Frankfurter API serving ECB daily reference rates. No API key. Rates are ECB reference rates for the stated date, not intraday spot.
+base_url: https://api.frankfurter.dev
+auth:
+  type: none
+endpoints:
+  - path: /rate
+    external_path: /v1/latest
+    method: GET
+    description: Latest ECB reference exchange rate from a base currency to target currencies. Use for FX_NOW_EUR, FX_NOW_CAD, FX_NOW_SEK and currency conversion amounts.
+    intents: [FX_NOW_EUR, FX_NOW_CAD, FX_NOW_SEK, CURRENCY_EXCHANGE_CONVERT]
+    params:
+      query:
+        required:
+          - name: base
+            type: string
+            intents: ["*"]
+            description: Three-letter base currency code, for example USD.
+          - name: symbols
+            type: string
+            intents: ["*"]
+            description: Comma-separated three-letter target currency codes, for example EUR.
+        optional:
+          - name: amount
+            type: number
+            intents: ["*"]
+            description: Amount of base currency to convert, default 1.
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

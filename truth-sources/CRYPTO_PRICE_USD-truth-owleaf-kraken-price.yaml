@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-kraken-price
+protocol: generic
+name: Kraken ticker
+description: Free public Kraken ticker, no key.
+base_url: https://api.kraken.com
+auth:
+  type: none
+endpoints:
+  - path: /ticker
+    external_path: /0/public/Ticker?pair=XBTUSD
+    method: GET
+    description: Free public Kraken ticker, no key.
+    intents: [CRYPTO_PRICE_USD]
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

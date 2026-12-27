@@ -1,0 +1,1419 @@
+[
+ [
+  9,
+  "STOCK_PRICE_ASX_EQUITY",
+  6,
+  {
+   "eligible": 9,
+   "quarantine": 124,
+   "rejected": 36
+  }
+ ],
+ [
+  49,
+  "STOCK_PRICE_US_EQUITY",
+  12,
+  {
+   "eligible": 49,
+   "quarantine": 95,
+   "rejected": 73
+  }
+ ],
+ [
+  57,
+  "FX_NOW_SEK",
+  24,
+  {
+   "eligible": 57,
+   "quarantine": 114,
+   "rejected": 58,
+   "superseded": 16
+  }
+ ],
+ [
+  61,
+  "FX_NOW_CAD",
+  23,
+  {
+   "eligible": 61,
+   "quarantine": 107,
+   "rejected": 63,
+   "superseded": 16
+  }
+ ],
+ [
+  61,
+  "FX_NOW_EUR",
+  29,
+  {
+   "eligible": 61,
+   "quarantine": 119,
+   "rejected": 57,
+   "superseded": 17
+  }
+ ],
+ [
+  63,
+  "WEATHER_CHECK_TEMPERATURE",
+  19,
+  {
+   "eligible": 63,
+   "quarantine": 67,
+   "rejected": 96
+  }
+ ],
+ [
+  136,
+  "SSL_VERIFICATION_CERT",
+  15,
+  {
+   "eligible": 136,
+   "quarantine": 101,
+   "rejected": 10
+  }
+ ],
+ [
+  170,
+  "TWITTER_SEARCH_GENERAL",
+  7,
+  {
+   "eligible": 170,
+   "quarantine": 92,
+   "rejected": 5
+  }
+ ],
+ [
+  186,
+  "CRYPTO_PRICE_USD",
+  20,
+  {
+   "eligible": 186,
+   "quarantine": 132,
+   "rejected": 26,
+   "superseded": 1
+  }
+ ],
+ [
+  186,
+  "KYC_BIOMETRIC_LIVENESS_GENERAL",
+  6,
+  {
+   "eligible": 186,
+   "quarantine": 86,
+   "rejected": 10
+  }
+ ],
+ [
+  199,
+  "DEEPFAKE_DETECTION_GENERAL",
+  8,
+  {
+   "eligible": 199,
+   "quarantine": 86,
+   "rejected": 13
+  }
+ ],
+ [
+  199,
+  "VIDEO_VERIFICATION_GENERAL",
+  8,
+  {
+   "eligible": 199,
+   "quarantine": 63,
+   "rejected": 30
+  }
+ ],
+ [
+  201,
+  "IMAGE_VERIFICATION_GENERAL",
+  7,
+  {
+   "eligible": 201,
+   "quarantine": 31,
+   "rejected": 36
+  }
+ ],
+ [
+  218,
+  "PORT_SCAN_AUDIT_GENERAL",
+  10,
+  {
+   "eligible": 218,
+   "quarantine": 85,
+   "rejected": 3
+  }
+ ],
+ [
+  221,
+  "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  8,
+  {
+   "eligible": 221,
+   "quarantine": 42,
+   "rejected": 21
+  }
+ ],
+ [
+  229,
+  "MEDIA_FORENSIC_VERIFY_GENERAL",
+  9,
+  {
+   "eligible": 229,
+   "quarantine": 487,
+   "rejected": 19
+  }
+ ],
+ [
+  246,
+  "SPEECH_TO_TEXT_GENERAL",
+  5,
+  {
+   "eligible": 246,
+   "quarantine": 51
+  }
+ ],
+ [
+  251,
+  "SOCIAL_BOT_DETECTION_GENERAL",
+  9,
+  {
+   "eligible": 251,
+   "quarantine": 932,
+   "rejected": 96
+  }
+ ],
+ [
+  256,
+  "TRAVEL_TRANSIT_LOCK_GENERAL",
+  8,
+  {
+   "eligible": 256,
+   "quarantine": 166,
+   "rejected": 27,
+   "superseded": 1
+  }
+ ],
+ [
+  256,
+  "URL_SCAN_VERDICT",
+  15,
+  {
+   "eligible": 256,
+   "quarantine": 91,
+   "rejected": 62,
+   "superseded": 2
+  }
+ ],
+ [
+  258,
+  "COMMERCE_PURCHASE_VERIFY_GENERAL",
+  11,
+  {
+   "eligible": 258,
+   "quarantine": 286,
+   "rejected": 25
+  }
+ ],
+ [
+  263,
+  "CURRENCY_EXCHANGE_CONVERT",
+  19,
+  {
+   "eligible": 263,
+   "quarantine": 32,
+   "rejected": 31,
+   "superseded": 8
+  }
+ ],
+ [
+  269,
+  "TELEGRAPH_KNOWLEDGE_GENERAL",
+  12,
+  {
+   "eligible": 269,
+   "quarantine": 115,
+   "rejected": 14
+  }
+ ],
+ [
+  283,
+  "TEXT_TO_SPEECH_GENERAL",
+  5,
+  {
+   "eligible": 283,
+   "quarantine": 848,
+   "rejected": 19
+  }
+ ],
+ [
+  288,
+  "PACKAGE_STATUS_GENERAL",
+  12,
+  {
+   "eligible": 288,
+   "quarantine": 404,
+   "rejected": 44
+  }
+ ],
+ [
+  299,
+  "DELIVERY_WINDOW_VERIFY_GENERAL",
+  13,
+  {
+   "eligible": 299,
+   "quarantine": 419,
+   "rejected": 167
+  }
+ ],
+ [
+  328,
+  "FLIGHT_AVAILABILITY_GENERAL",
+  5,
+  {
+   "eligible": 328,
+   "quarantine": 301,
+   "rejected": 77
+  }
+ ],
+ [
+  333,
+  "SKU_IN_STOCK_GENERAL",
+  14,
+  {
+   "eligible": 333,
+   "quarantine": 543,
+   "rejected": 81
+  }
+ ],
+ [
+  338,
+  "VESSEL_TELEMETRY_VERIFY_GENERAL",
+  11,
+  {
+   "eligible": 338,
+   "quarantine": 360,
+   "rejected": 32,
+   "superseded": 2
+  }
+ ],
+ [
+  344,
+  "HOTEL_AVAILABILITY_GENERAL",
+  5,
+  {
+   "eligible": 344,
+   "quarantine": 492,
+   "rejected": 24
+  }
+ ],
+ [
+  357,
+  "CHATBOT_CONVERSATION_GENERAL",
+  9,
+  {
+   "eligible": 357,
+   "quarantine": 83,
+   "rejected": 14
+  }
+ ],
+ [
+  357,
+  "LIVE_PORT_CONGESTION_GENERAL",
+  11,
+  {
+   "eligible": 357,
+   "quarantine": 273,
+   "rejected": 61,
+   "superseded": 2
+  }
+ ],
+ [
+  358,
+  "LANGUAGE_GENERATION_GENERAL",
+  8,
+  {
+   "eligible": 358,
+   "quarantine": 106,
+   "rejected": 23
+  }
+ ],
+ [
+  361,
+  "EMBEDDING_GENERATION_GENERAL",
+  6,
+  {
+   "eligible": 361,
+   "quarantine": 94,
+   "rejected": 572
+  }
+ ],
+ [
+  362,
+  "IMAGE_CAPTIONING_GENERAL",
+  9,
+  {
+   "eligible": 362,
+   "quarantine": 171,
+   "rejected": 5
+  }
+ ],
+ [
+  391,
+  "NEWS_SEARCH_GENERAL",
+  10,
+  {
+   "eligible": 391,
+   "quarantine": 458,
+   "rejected": 22
+  }
+ ],
+ [
+  407,
+  "LIVE_SHELF_PRICE_GENERAL",
+  14,
+  {
+   "admitted": 6,
+   "eligible": 407,
+   "quarantine": 554,
+   "rejected": 60
+  }
+ ],
+ [
+  416,
+  "REGRESSION_VERIFY_GENERAL",
+  17,
+  {
+   "eligible": 416,
+   "quarantine": 647,
+   "rejected": 93
+  }
+ ],
+ [
+  432,
+  "TASK_COMPLETION_GENERAL",
+  9,
+  {
+   "eligible": 432,
+   "quarantine": 22,
+   "rejected": 14
+  }
+ ],
+ [
+  455,
+  "FARE_RULE_VERIFY_GENERAL",
+  10,
+  {
+   "eligible": 455,
+   "quarantine": 221,
+   "rejected": 31
+  }
+ ],
+ [
+  457,
+  "PRODUCT_AUTHENTICITY_GENERAL",
+  10,
+  {
+   "eligible": 457,
+   "quarantine": 282,
+   "rejected": 35,
+   "superseded": 1
+  }
+ ],
+ [
+  459,
+  "AGENT_TASK_GENERAL",
+  9,
+  {
+   "eligible": 459,
+   "quarantine": 89,
+   "rejected": 31
+  }
+ ],
+ [
+  460,
+  "DATACENTER_TELEMETRY_VERIFY_GENERAL",
+  9,
+  {
+   "eligible": 460,
+   "quarantine": 440,
+   "rejected": 107
+  }
+ ],
+ [
+  462,
+  "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+  9,
+  {
+   "eligible": 462,
+   "quarantine": 100,
+   "rejected": 105
+  }
+ ],
+ [
+  467,
+  "CARRIER_SERVICEABILITY_GENERAL",
+  11,
+  {
+   "eligible": 467,
+   "quarantine": 144,
+   "rejected": 60
+  }
+ ],
+ [
+  468,
+  "TRAVEL_DISRUPTION_GENERAL",
+  11,
+  {
+   "eligible": 468,
+   "quarantine": 231,
+   "rejected": 95
+  }
+ ],
+ [
+  471,
+  "CREDIT_SCORE_VERIFY_GENERAL",
+  9,
+  {
+   "eligible": 471,
+   "quarantine": 121,
+   "rejected": 78
+  }
+ ],
+ [
+  479,
+  "CHAT_COMPLETION_GENERAL",
+  10,
+  {
+   "eligible": 479,
+   "quarantine": 1
+  }
+ ],
+ [
+  486,
+  "FRAUD_DETECTION_GENERAL",
+  10,
+  {
+   "eligible": 486,
+   "quarantine": 169,
+   "rejected": 6
+  }
+ ],
+ [
+  493,
+  "GAS_PRICE_GENERAL",
+  18,
+  {
+   "eligible": 493,
+   "quarantine": 235,
+   "rejected": 52,
+   "superseded": 1
+  }
+ ],
+ [
+  517,
+  "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  13,
+  {
+   "eligible": 517,
+   "quarantine": 210,
+   "rejected": 31
+  }
+ ],
+ [
+  529,
+  "RETURN_POLICY_VERIFY_GENERAL",
+  12,
+  {
+   "eligible": 529,
+   "quarantine": 264,
+   "rejected": 15
+  }
+ ],
+ [
+  531,
+  "SHIPMENT_DELAY_RISK_GENERAL",
+  13,
+  {
+   "eligible": 531,
+   "quarantine": 186,
+   "rejected": 49
+  }
+ ],
+ [
+  542,
+  "CONTENT_MODERATION_GENERAL",
+  12,
+  {
+   "eligible": 542,
+   "quarantine": 108,
+   "rejected": 52
+  }
+ ],
+ [
+  548,
+  "TOKEN_HOLDER_COUNT_GENERAL",
+  11,
+  {
+   "eligible": 548,
+   "quarantine": 108,
+   "rejected": 2
+  }
+ ],
+ [
+  572,
+  "CLOUD_RESOURCE_USAGE_GENERAL",
+  9,
+  {
+   "eligible": 572,
+   "quarantine": 108,
+   "rejected": 80
+  }
+ ],
+ [
+  590,
+  "AI_TEXT_DETECTION_GENERAL",
+  10,
+  {
+   "eligible": 590,
+   "quarantine": 922,
+   "rejected": 50
+  }
+ ],
+ [
+  610,
+  "IP_GEOLOCATION_GENERAL",
+  13,
+  {
+   "eligible": 610,
+   "quarantine": 1007,
+   "rejected": 6
+  }
+ ],
+ [
+  630,
+  "TRANSACTION_RISK_GENERAL",
+  13,
+  {
+   "eligible": 630,
+   "quarantine": 115,
+   "rejected": 62
+  }
+ ],
+ [
+  643,
+  "NEWS_HEADLINES_GENERAL",
+  8,
+  {
+   "eligible": 643,
+   "quarantine": 123,
+   "rejected": 598
+  }
+ ],
+ [
+  666,
+  "ASSET_RESERVE_ATTESTATION_GENERAL",
+  14,
+  {
+   "eligible": 666,
+   "quarantine": 440,
+   "rejected": 14,
+   "superseded": 86
+  }
+ ],
+ [
+  690,
+  "TEXT_GENERATION_GENERAL",
+  9,
+  {
+   "eligible": 690,
+   "quarantine": 193,
+   "rejected": 13,
+   "superseded": 1
+  }
+ ],
+ [
+  696,
+  "KEYWORD_EXTRACTION_GENERAL",
+  11,
+  {
+   "eligible": 696,
+   "quarantine": 162,
+   "rejected": 40
+  }
+ ],
+ [
+  702,
+  "API_HEALTH_CHECK_GENERAL",
+  11,
+  {
+   "eligible": 702,
+   "quarantine": 277,
+   "rejected": 73
+  }
+ ],
+ [
+  758,
+  "FRAUD_RISK_GENERAL",
+  15,
+  {
+   "eligible": 758,
+   "quarantine": 162,
+   "rejected": 89,
+   "superseded": 1
+  }
+ ],
+ [
+  764,
+  "CUSTOMER_TICKET_RESOLUTION_GENERAL",
+  20,
+  {
+   "eligible": 764,
+   "quarantine": 102,
+   "rejected": 57
+  }
+ ],
+ [
+  770,
+  "TEXT_AUTHENTICITY_CHECK_GENERAL",
+  9,
+  {
+   "eligible": 770,
+   "quarantine": 728,
+   "rejected": 230
+  }
+ ],
+ [
+  790,
+  "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+  17,
+  {
+   "eligible": 790,
+   "quarantine": 1401,
+   "rejected": 518,
+   "superseded": 29
+  }
+ ],
+ [
+  816,
+  "WAREHOUSE_INVENTORY_GENERAL",
+  15,
+  {
+   "eligible": 816,
+   "quarantine": 742,
+   "rejected": 50
+  }
+ ],
+ [
+  843,
+  "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+  17,
+  {
+   "eligible": 843,
+   "quarantine": 190,
+   "rejected": 38,
+   "superseded": 46
+  }
+ ],
+ [
+  860,
+  "URL_SAFE_GENERAL",
+  16,
+  {
+   "eligible": 860,
+   "quarantine": 143,
+   "rejected": 21
+  }
+ ],
+ [
+  870,
+  "PAYMENT_METHOD_VERIFY_GENERAL",
+  10,
+  {
+   "eligible": 870,
+   "quarantine": 1020,
+   "rejected": 36,
+   "superseded": 117
+  }
+ ],
+ [
+  922,
+  "WEATHER_FORECAST_GENERAL",
+  15,
+  {
+   "eligible": 922,
+   "quarantine": 381,
+   "rejected": 9
+  }
+ ],
+ [
+  932,
+  "ROUTE_ETA_GENERAL",
+  8,
+  {
+   "eligible": 932,
+   "quarantine": 728,
+   "rejected": 58
+  }
+ ],
+ [
+  940,
+  "MALWARE_DETECTION_HASH",
+  13,
+  {
+   "eligible": 940,
+   "quarantine": 472,
+   "rejected": 1,
+   "superseded": 1
+  }
+ ],
+ [
+  964,
+  "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  15,
+  {
+   "eligible": 964,
+   "quarantine": 284,
+   "rejected": 15
+  }
+ ],
+ [
+  989,
+  "CONTENT_VERIFICATION_GENERAL",
+  9,
+  {
+   "eligible": 989,
+   "quarantine": 202,
+   "rejected": 515
+  }
+ ],
+ [
+  995,
+  "WALLET_BALANCE_CHECK_GENERAL",
+  17,
+  {
+   "eligible": 995,
+   "quarantine": 191,
+   "rejected": 20
+  }
+ ],
+ [
+  996,
+  "CRYPTO_YIELD_RATE_GENERAL",
+  10,
+  {
+   "eligible": 996,
+   "quarantine": 298,
+   "rejected": 8,
+   "superseded": 1
+  }
+ ],
+ [
+  1016,
+  "THREAT_INTELLIGENCE_INDICATOR",
+  18,
+  {
+   "eligible": 1016,
+   "quarantine": 2051,
+   "rejected": 10,
+   "superseded": 2
+  }
+ ],
+ [
+  1017,
+  "CODE_PATCH_VERIFY_GENERAL",
+  18,
+  {
+   "eligible": 1017,
+   "quarantine": 315,
+   "rejected": 15
+  }
+ ],
+ [
+  1017,
+  "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  19,
+  {
+   "eligible": 1017,
+   "quarantine": 625,
+   "rejected": 229
+  }
+ ],
+ [
+  1025,
+  "LOAN_INTEREST_RATE_QUOTE_GENERAL",
+  13,
+  {
+   "eligible": 1025,
+   "quarantine": 622,
+   "rejected": 234,
+   "superseded": 156
+  }
+ ],
+ [
+  1029,
+  "DOCUMENT_AUTHENTICITY_GENERAL",
+  13,
+  {
+   "eligible": 1029,
+   "quarantine": 711,
+   "rejected": 15
+  }
+ ],
+ [
+  1072,
+  "SERVER_UPTIME_MONITOR_GENERAL",
+  11,
+  {
+   "eligible": 1072,
+   "quarantine": 103,
+   "rejected": 35
+  }
+ ],
+ [
+  1147,
+  "DNS_RECORD_LOOKUP_GENERAL",
+  16,
+  {
+   "eligible": 1147,
+   "quarantine": 1226,
+   "rejected": 28
+  }
+ ],
+ [
+  1149,
+  "SPORTS_SCORE_GENERAL",
+  12,
+  {
+   "eligible": 1149,
+   "quarantine": 947,
+   "rejected": 31,
+   "superseded": 156
+  }
+ ],
+ [
+  1307,
+  "TASK_EXECUTION_QUALITY_GENERAL",
+  28,
+  {
+   "eligible": 1307,
+   "quarantine": 339,
+   "rejected": 75
+  }
+ ],
+ [
+  1313,
+  "WASH_TRADING_DETECTION_GENERAL",
+  16,
+  {
+   "eligible": 1313,
+   "quarantine": 528,
+   "rejected": 9
+  }
+ ],
+ [
+  1314,
+  "B2B_IDENTITY_ENRICHMENT_GENERAL",
+  12,
+  {
+   "eligible": 1314,
+   "quarantine": 637,
+   "rejected": 78,
+   "superseded": 156
+  }
+ ],
+ [
+  1355,
+  "GRID_POWER_PRICE_GENERAL",
+  16,
+  {
+   "eligible": 1355,
+   "quarantine": 849,
+   "rejected": 88,
+   "superseded": 156
+  }
+ ],
+ [
+  1363,
+  "RESEARCH_SYNTHESIS_GENERAL",
+  14,
+  {
+   "eligible": 1363,
+   "quarantine": 473,
+   "rejected": 69,
+   "superseded": 5
+  }
+ ],
+ [
+  1368,
+  "CONTRACT_OBLIGATION_AUDIT_GENERAL",
+  32,
+  {
+   "admitted": 13,
+   "eligible": 1368,
+   "quarantine": 461,
+   "rejected": 102,
+   "superseded": 20
+  }
+ ],
+ [
+  1371,
+  "CVE_LOOKUP_CVSS",
+  27,
+  {
+   "eligible": 1371,
+   "quarantine": 2611,
+   "rejected": 254,
+   "superseded": 2
+  }
+ ],
+ [
+  1372,
+  "CODE_GENERATION_GENERAL",
+  14,
+  {
+   "eligible": 1372,
+   "quarantine": 60,
+   "rejected": 1
+  }
+ ],
+ [
+  1442,
+  "CONTENT_EXTRACTION_GENERAL",
+  21,
+  {
+   "admitted": 23,
+   "eligible": 1442,
+   "quarantine": 1338,
+   "rejected": 48,
+   "superseded": 91
+  }
+ ],
+ [
+  1442,
+  "SLA_COMPLIANCE_GENERAL",
+  18,
+  {
+   "eligible": 1442,
+   "quarantine": 775,
+   "rejected": 33
+  }
+ ],
+ [
+  1443,
+  "SENTIMENT_ANALYSIS_GENERAL",
+  11,
+  {
+   "eligible": 1443,
+   "quarantine": 539,
+   "rejected": 3
+  }
+ ],
+ [
+  1454,
+  "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  19,
+  {
+   "eligible": 1454,
+   "quarantine": 84,
+   "rejected": 61
+  }
+ ],
+ [
+  1456,
+  "STORM_ALERT_GENERAL",
+  14,
+  {
+   "eligible": 1456,
+   "quarantine": 256,
+   "rejected": 75
+  }
+ ],
+ [
+  1458,
+  "VENDOR_VERIFY_GENERAL",
+  15,
+  {
+   "eligible": 1458,
+   "quarantine": 103,
+   "rejected": 12
+  }
+ ],
+ [
+  1475,
+  "AIR_QUALITY_INDEX_GENERAL",
+  16,
+  {
+   "eligible": 1475,
+   "quarantine": 1069,
+   "rejected": 35,
+   "superseded": 46
+  }
+ ],
+ [
+  1495,
+  "PURCHASE_ORDER_VERIFY_GENERAL",
+  16,
+  {
+   "eligible": 1495,
+   "quarantine": 640,
+   "rejected": 53
+  }
+ ],
+ [
+  1507,
+  "TEXT_CLASSIFICATION_GENERAL",
+  16,
+  {
+   "eligible": 1507,
+   "quarantine": 995,
+   "rejected": 44
+  }
+ ],
+ [
+  1610,
+  "PLAGIARISM_DETECTION_GENERAL",
+  8,
+  {
+   "eligible": 1610,
+   "quarantine": 10,
+   "rejected": 30
+  }
+ ],
+ [
+  1634,
+  "ENTITY_EXTRACTION_GENERAL",
+  15,
+  {
+   "eligible": 1634,
+   "quarantine": 514,
+   "rejected": 95,
+   "superseded": 22
+  }
+ ],
+ [
+  1635,
+  "ONCHAIN_METRIC_VERIFY_GENERAL",
+  18,
+  {
+   "eligible": 1635,
+   "quarantine": 816,
+   "rejected": 163,
+   "superseded": 109
+  }
+ ],
+ [
+  1636,
+  "WEB_SEARCH_GENERAL",
+  13,
+  {
+   "eligible": 1636,
+   "quarantine": 548,
+   "rejected": 61,
+   "superseded": 1
+  }
+ ],
+ [
+  1640,
+  "CRYPTO_TRANSFER_VERIFY_GENERAL",
+  13,
+  {
+   "eligible": 1640,
+   "quarantine": 1543,
+   "rejected": 5,
+   "superseded": 112
+  }
+ ],
+ [
+  1690,
+  "GRAMMAR_SPELL_CHECK_GENERAL",
+  10,
+  {
+   "eligible": 1690,
+   "quarantine": 636,
+   "rejected": 1,
+   "superseded": 11
+  }
+ ],
+ [
+  1701,
+  "SEMANTIC_SIMILARITY_GENERAL",
+  9,
+  {
+   "eligible": 1701,
+   "quarantine": 226,
+   "rejected": 1
+  }
+ ],
+ [
+  1754,
+  "EMAIL_SECURITY_GENERAL",
+  21,
+  {
+   "eligible": 1754,
+   "quarantine": 697,
+   "rejected": 6,
+   "superseded": 43
+  }
+ ],
+ [
+  1782,
+  "LLM_OUTPUT_EVALUATION_GENERAL",
+  26,
+  {
+   "admitted": 13,
+   "eligible": 1782,
+   "quarantine": 1194,
+   "rejected": 227
+  }
+ ],
+ [
+  1826,
+  "RESEARCH_QUERY_GENERAL",
+  18,
+  {
+   "eligible": 1826,
+   "quarantine": 901,
+   "rejected": 75
+  }
+ ],
+ [
+  1884,
+  "THREAT_IP_REPUTATION_GENERAL",
+  9,
+  {
+   "eligible": 1884,
+   "quarantine": 1037,
+   "rejected": 133,
+   "superseded": 1
+  }
+ ],
+ [
+  1905,
+  "ACADEMIC_SEARCH_GENERAL",
+  26,
+  {
+   "eligible": 1905,
+   "quarantine": 4167,
+   "rejected": 93
+  }
+ ],
+ [
+  1946,
+  "TVL_LOOKUP_GENERAL",
+  18,
+  {
+   "eligible": 1946,
+   "quarantine": 1696,
+   "rejected": 29
+  }
+ ],
+ [
+  1948,
+  "SMART_CONTRACT_AUDIT_GENERAL",
+  22,
+  {
+   "admitted": 2,
+   "eligible": 1948,
+   "quarantine": 781,
+   "rejected": 48
+  }
+ ],
+ [
+  1986,
+  "TEXT_SUMMARIZATION_GENERAL",
+  14,
+  {
+   "eligible": 1986,
+   "quarantine": 505,
+   "rejected": 34
+  }
+ ],
+ [
+  2075,
+  "SECURITY_REVIEW_GENERAL",
+  27,
+  {
+   "admitted": 7,
+   "eligible": 2075,
+   "quarantine": 347,
+   "rejected": 152
+  }
+ ],
+ [
+  2079,
+  "CODE_REVIEW_GENERAL",
+  35,
+  {
+   "admitted": 1,
+   "eligible": 2079,
+   "quarantine": 393,
+   "rejected": 83
+  }
+ ],
+ [
+  2492,
+  "INVOICE_LEDGER_RECONCILE_GENERAL",
+  24,
+  {
+   "eligible": 2492,
+   "quarantine": 2315,
+   "rejected": 40
+  }
+ ],
+ [
+  2559,
+  "MINING_HASHPRICE_VERIFY_GENERAL",
+  14,
+  {
+   "eligible": 2559,
+   "quarantine": 1528,
+   "rejected": 124,
+   "superseded": 53
+  }
+ ],
+ [
+  2705,
+  "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  18,
+  {
+   "eligible": 2705,
+   "quarantine": 2405,
+   "rejected": 86
+  }
+ ],
+ [
+  3453,
+  "MACRO_ECONOMIC_INDICATOR_GENERAL",
+  26,
+  {
+   "eligible": 3453,
+   "quarantine": 2934,
+   "rejected": 1358,
+   "superseded": 156
+  }
+ ],
+ [
+  3534,
+  "LANGUAGE_TRANSLATION_GENERAL",
+  19,
+  {
+   "eligible": 3534,
+   "quarantine": 257,
+   "rejected": 33
+  }
+ ],
+ [
+  4144,
+  "FINANCIAL_DATA_GENERAL",
+  17,
+  {
+   "eligible": 4144,
+   "quarantine": 2648,
+   "rejected": 57
+  }
+ ],
+ [
+  4149,
+  "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+  26,
+  {
+   "eligible": 4149,
+   "quarantine": 4828,
+   "rejected": 306,
+   "superseded": 165
+  }
+ ],
+ [
+  4372,
+  "QUESTION_ANSWERING_GENERAL",
+  25,
+  {
+   "eligible": 4372,
+   "quarantine": 3016,
+   "rejected": 97,
+   "superseded": 5
+  }
+ ],
+ [
+  4790,
+  "ONCHAIN_TX_LOOKUP_GENERAL",
+  22,
+  {
+   "eligible": 4790,
+   "quarantine": 4991,
+   "rejected": 4,
+   "superseded": 168
+  }
+ ],
+ [
+  5198,
+  "REGULATORY_FILING_MONITOR_GENERAL",
+  25,
+  {
+   "eligible": 5198,
+   "quarantine": 4680,
+   "rejected": 1260
+  }
+ ],
+ [
+  5433,
+  "FACT_CHECK_GENERAL",
+  26,
+  {
+   "admitted": 7,
+   "eligible": 5433,
+   "quarantine": 8411,
+   "rejected": 42
+  }
+ ],
+ [
+  6981,
+  "VULNERABILITY_TRIAGE_GENERAL",
+  32,
+  {
+   "eligible": 6981,
+   "quarantine": 5330,
+   "rejected": 745,
+   "superseded": 3
+  }
+ ],
+ [
+  7236,
+  "SANCTIONS_SCREENING_MATCH_GENERAL",
+  30,
+  {
+   "eligible": 7236,
+   "quarantine": 4766,
+   "rejected": 234,
+   "superseded": 184
+  }
+ ],
+ [
+  8152,
+  "WEATHER_FORECAST_VERIFY_GENERAL",
+  21,
+  {
+   "eligible": 8152,
+   "quarantine": 8008,
+   "rejected": 154
+  }
+ ],
+ [
+  10521,
+  "GAME_RESULT_GENERAL",
+  14,
+  {
+   "admitted": 12,
+   "eligible": 10521,
+   "quarantine": 7306,
+   "rejected": 89,
+   "superseded": 156
+  }
+ ],
+ [
+  99999,
+  "SHIP_RATE_ETA_GENERAL",
+  "Remote end closed connection without response",
+  null
+ ]
+]

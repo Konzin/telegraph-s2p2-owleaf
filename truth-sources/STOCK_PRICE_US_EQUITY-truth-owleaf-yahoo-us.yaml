@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-yahoo-us
+protocol: generic
+name: Yahoo Finance chart
+description: Free Yahoo Finance chart API, regular market price, no key.
+base_url: https://query1.finance.yahoo.com
+auth:
+  type: none
+endpoints:
+  - path: /chart
+    external_path: /v8/finance/chart/AAPL?interval=1d&range=1d
+    method: GET
+    description: Free Yahoo Finance chart API, regular market price, no key.
+    intents: [STOCK_PRICE_US_EQUITY]
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

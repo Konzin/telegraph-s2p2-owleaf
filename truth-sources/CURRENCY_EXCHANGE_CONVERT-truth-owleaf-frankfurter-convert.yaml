@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-frankfurter-convert
+protocol: generic
+name: Frankfurter ECB rates
+description: Free ECB reference exchange rates with amount conversion, no key.
+base_url: https://api.frankfurter.dev
+auth:
+  type: none
+endpoints:
+  - path: /convert
+    external_path: /v1/latest?amount=100&base=USD&symbols=EUR,GBP,JPY
+    method: GET
+    description: Free ECB reference exchange rates with amount conversion, no key.
+    intents: [CURRENCY_EXCHANGE_CONVERT]
+semantics:
+  supported_intents:
+    - CURRENCY_EXCHANGE_CONVERT

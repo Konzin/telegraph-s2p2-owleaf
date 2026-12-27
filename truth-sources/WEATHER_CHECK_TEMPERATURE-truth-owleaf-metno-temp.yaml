@@ -1,0 +1,29 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-metno-temp
+protocol: generic
+name: MET Norway Locationforecast
+description: Free MET Norway forecast, air temperature by coordinates, no key.
+base_url: https://api.met.no
+auth:
+  type: none
+endpoints:
+  - path: /compact
+    external_path: /weatherapi/locationforecast/2.0/compact
+    method: GET
+    description: Free MET Norway forecast, air temperature by coordinates, no key.
+    intents: [WEATHER_CHECK_TEMPERATURE]
+    params:
+      query:
+        required:
+          - name: lat
+            type: number
+            intents: ['*']
+            description: Latitude decimal degrees.
+          - name: lon
+            type: number
+            intents: ['*']
+            description: Longitude decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

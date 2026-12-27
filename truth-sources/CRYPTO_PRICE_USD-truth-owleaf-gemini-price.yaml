@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-gemini-price
+protocol: generic
+name: Gemini pubticker
+description: Free public Gemini ticker, last price USD, no key.
+base_url: https://api.gemini.com
+auth:
+  type: none
+endpoints:
+  - path: /pubticker
+    external_path: /v1/pubticker/btcusd
+    method: GET
+    description: Free public Gemini ticker, last price USD, no key.
+    intents: [CRYPTO_PRICE_USD]
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

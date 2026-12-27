@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-circl-cvss
+protocol: generic
+name: CIRCL CVE search
+description: Free CIRCL CVE record lookup, no key.
+base_url: https://cve.circl.lu
+auth:
+  type: none
+endpoints:
+  - path: /cve
+    external_path: /api/cve/CVE-2021-44228
+    method: GET
+    description: Free CIRCL CVE record lookup, no key.
+    intents: [CVE_LOOKUP_CVSS]
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

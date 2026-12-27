@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-shodan-cvedb
+protocol: generic
+name: Shodan CVEDB
+description: Free CVE database with CVSS scores, no key.
+base_url: https://cvedb.shodan.io
+auth:
+  type: none
+endpoints:
+  - path: /cve
+    external_path: /cve/CVE-2021-44228
+    method: GET
+    description: Free CVE database with CVSS scores, no key.
+    intents: [CVE_LOOKUP_CVSS]
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

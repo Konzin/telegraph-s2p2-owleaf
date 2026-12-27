@@ -1,0 +1,29 @@
+version: "1"
+kind: miner
+slug: owleaf-dns-cloudflare
+protocol: generic
+name: Owleaf DNS Lookup (Cloudflare DoH)
+description: DNS record lookup via Cloudflare DNS-over-HTTPS JSON API. No API key. Status 0 is NOERROR; Answer array holds records with data and TTL.
+base_url: https://cloudflare-dns.com
+auth:
+  type: none
+endpoints:
+  - path: /query
+    external_path: /dns-query
+    method: GET
+    description: Look up DNS records for a domain name and record type.
+    intents: [DNS_RECORD_LOOKUP_GENERAL]
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ["*"]
+            description: Domain name to look up, for example example.com.
+          - name: type
+            type: string
+            intents: ["*"]
+            description: Record type, for example A, AAAA, MX, TXT, CNAME, NS.
+semantics:
+  supported_intents:
+    - DNS_RECORD_LOOKUP_GENERAL

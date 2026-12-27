@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-vatcomply-sek
+protocol: generic
+name: Vatcomply rates
+description: Free exchange rates, no key.
+base_url: https://api.vatcomply.com
+auth:
+  type: none
+endpoints:
+  - path: /rates
+    external_path: /rates?base=USD
+    method: GET
+    description: Free exchange rates, no key.
+    intents: [FX_NOW_SEK]
+semantics:
+  supported_intents:
+    - FX_NOW_SEK

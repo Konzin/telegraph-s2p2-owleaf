@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-yahoo-asx
+protocol: generic
+name: Yahoo Finance chart ASX
+description: Free Yahoo Finance chart API for ASX symbols, no key.
+base_url: https://query1.finance.yahoo.com
+auth:
+  type: none
+endpoints:
+  - path: /chart
+    external_path: /v8/finance/chart/BHP.AX?interval=1d&range=1d
+    method: GET
+    description: Free Yahoo Finance chart API for ASX symbols, no key.
+    intents: [STOCK_PRICE_ASX_EQUITY]
+semantics:
+  supported_intents:
+    - STOCK_PRICE_ASX_EQUITY

@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-erapi-convert
+protocol: generic
+name: Open ExchangeRate-API
+description: Free open exchange rates, no key.
+base_url: https://open.er-api.com
+auth:
+  type: none
+endpoints:
+  - path: /latest
+    external_path: /v6/latest/USD
+    method: GET
+    description: Free open exchange rates, no key.
+    intents: [CURRENCY_EXCHANGE_CONVERT]
+semantics:
+  supported_intents:
+    - CURRENCY_EXCHANGE_CONVERT

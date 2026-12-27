@@ -1,0 +1,18 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-frankfurter-eur
+protocol: generic
+name: Frankfurter ECB rates
+description: Free ECB reference exchange rates, no key.
+base_url: https://api.frankfurter.dev
+auth:
+  type: none
+endpoints:
+  - path: /latest
+    external_path: /v1/latest?base=USD&symbols=EUR
+    method: GET
+    description: Free ECB reference exchange rates, no key.
+    intents: [FX_NOW_EUR]
+semantics:
+  supported_intents:
+    - FX_NOW_EUR

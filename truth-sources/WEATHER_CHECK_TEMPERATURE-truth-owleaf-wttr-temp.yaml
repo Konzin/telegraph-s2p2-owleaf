@@ -1,0 +1,25 @@
+version: '1'
+kind: miner
+slug: truth-owleaf-wttr-temp
+protocol: generic
+name: wttr.in
+description: Free weather service by place name, no key.
+base_url: https://wttr.in
+auth:
+  type: none
+endpoints:
+  - path: /weather
+    external_path: /London?format=j1
+    method: GET
+    description: Free weather service by place name, no key.
+    intents: [WEATHER_CHECK_TEMPERATURE]
+    params:
+      query:
+        required:
+          - name: place
+            type: string
+            intents: ['*']
+            description: Place name, for example London, Karachi, Tokyo.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE
